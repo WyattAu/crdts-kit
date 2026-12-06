@@ -1,0 +1,14 @@
+# crdts-kit
+
+> CRDT toolkit: RGA replicated string with tombstones, participant presence, serde + wasm support. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [crdts-kit](https://docs.rs/crdts-kit): v1.0.0, CRDT toolkit: RGA replicated string with tombstones, participant presence, serde + wasm support
+
+## Docs
+
+- [crdts-kit site](https://crdts-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/crdts-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
