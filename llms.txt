@@ -1,0 +1,12 @@
+# crdts-kit
+
+> <!-- gen-agents-md v1 managed: begin (regenerate with scripts/gen-agents-md.py) --> Generated 2026-12-09 from engineering-standards/estate.yml.
+
+- [AGENTS.md](AGENTS.md)
+- [CHANGELOG.md](CHANGELOG.md)
+- [REQUIREMENTS.md](REQUIREMENTS.md)
+- [THREAT-MODEL.md](THREAT-MODEL.md)
+- [document.rs](src/document.rs)
+- [text.rs](src/text.rs)
+- [kani.rs](tests/kani.rs)
+- [proptest.rs](tests/proptest.rs)
